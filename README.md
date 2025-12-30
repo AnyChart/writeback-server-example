@@ -1,5 +1,7 @@
 # AnyChart Writeback Server for Spreadsheets Extensions
 
+This is a sample writeback server implementation for the TableSheet writeback functionality in the AnyChart Spreadsheets extension, introduced in version 1.1.0 ([version history](https://qlik.anychart.com/extensions/spreadsheets/history/?version=1.1.0)). It is designed to work with the writeback mechanism described in the Spreadsheets documentation ([writeback docs](https://qlik.anychart.com/extensions/spreadsheets/docs/#writeback)) and supports persisting user edits made in TableSheet back to an external data source. The server demonstrates the required API, request flow, and data handling patterns used by the extension.
+
 ## ⚠️ Disclaimer
 
 This repository contains a sample writeback server implementation provided to demonstrate recommended architectural patterns, component responsibilities, and typical data flows involved in building a writeback service.
